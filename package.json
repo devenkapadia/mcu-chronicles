@@ -1,0 +1,30 @@
+{
+  "name": "mcu-chronicles",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The MCU Chronicles - an interactive, static archive of the Marvel Cinematic Universe timeline before Avengers: Doomsday.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:data": "node scripts/check-data.mjs",
+    "check:robust": "node scripts/check-robustness.mjs",
+    "validate": "npm run build && node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/cinzel": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "puppeteer-core": "^26.0.0",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.1"
+  }
+}
