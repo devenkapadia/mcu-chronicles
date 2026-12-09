@@ -1,0 +1,1464 @@
+{
+  "metadata": {
+    "title": "Avengers: Doomsday - Rumours, Predictions and Theories",
+    "description": "A researched collection of reported rumours, alleged leaks, fan theories and predictions. Official facts are separated from unverified claims; credibility measures source support, not whether a speculative outcome feels plausible.",
+    "lastUpdated": "2026-12-04",
+    "researchCutoff": "2026-12-04",
+    "totalClaims": 28,
+    "methodology": {
+      "cutoff": "Only material published on or before 2026-12-04 is included.",
+      "credibilityScale": "1 = very weak; 2 = weak single-source claim; 3 = moderate identifiable source or partial corroboration; 4 = strong corroborated reporting; 5 = official confirmation.",
+      "confidenceScale": "high, medium, low and very-low describe support for a claim, not a guarantee that an unverified plot claim is true.",
+      "sourceHandling": "Repeated articles tracing to one anonymous source count as one source chain. Trailer observations are not treated as confirmation of interpretations.",
+      "limitations": "A source-linked research snapshot, not a guarantee that every public social post or private paywalled scoop has been captured. Anonymous alleged leaks are not independently authenticated."
+    }
+  },
+  "categories": [
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "description": "Victor von Doom's identity, motives, abilities and relationships."
+    },
+    {
+      "id": "avengers-returning",
+      "name": "Avengers and returning characters",
+      "description": "Returning MCU heroes and their possible story roles."
+    },
+    {
+      "id": "x-men-legacy",
+      "name": "X-Men and legacy Marvel universes",
+      "description": "Legacy X-Men characters and alternate-universe appearances."
+    },
+    {
+      "id": "fantastic-four",
+      "name": "Fantastic Four",
+      "description": "The Richards family, their universe and Doom connection."
+    },
+    {
+      "id": "story-plot",
+      "name": "Story and plot",
+      "description": "Multiversal events, incursions, team-ups and Secret Wars setup."
+    },
+    {
+      "id": "production-release",
+      "name": "Production and release",
+      "description": "Filming, screenplay, reshoots, runtime, trailers and release."
+    },
+    {
+      "id": "spider-man-legacy",
+      "name": "Spider-Man and legacy appearances",
+      "description": "Unannounced Spider-Man, Deadpool and Wolverine appearances."
+    }
+  ],
+  "rumours": [
+    {
+      "id": "rumour-001",
+      "title": "Doom's past is connected to the Fantastic Four",
+      "shortTitle": "Doom's history with Reed and Sue",
+      "category": "doctor-doom",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2026-07-25",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Officially presented Comic-Con footage frames Victor von Doom as someone with a personal history involving Reed Richards and Sue Storm.",
+      "detailedExplanation": "TheWrap's report from Marvel's July 25, 2026 Hall H presentation describes exclusive footage in which Sue recalls Victor as exceptionally intelligent but formerly kind and caring. This confirms a personal history in the film's setup, but not the full origin, nature of the relationship or exact cause of their separation.",
+      "evidence": [
+        "TheWrap reported dialogue from Marvel's exclusive Hall H footage.",
+        "The reported dialogue explicitly references Victor's former character and his connection to Reed and Sue."
+      ],
+      "counterEvidence": [
+        "The footage was an exclusive convention presentation, not a complete public scene.",
+        "It does not establish whether Doom and Reed were friends, rivals or colleagues."
+      ],
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm"
+      ],
+      "relatedProjects": [
+        "Fantastic Four: First Steps",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "Fantastic Four: First Steps introduces the MCU's Fantastic Four."
+      ],
+      "sourceCredibility": 4,
+      "confidence": "high",
+      "confidenceExplanation": "A reputable trade outlet directly reported official studio footage; the broader backstory remains unknown.",
+      "sources": [
+        {
+          "publisher": "TheWrap",
+          "author": "Jeremy Fuster",
+          "publishedDate": "2026-07-25",
+          "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+          "sourceType": "original-report",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-002",
+        "rumour-003"
+      ],
+      "editorialNotes": "Do not extrapolate this into a confirmed betrayal or complete origin story."
+    },
+    {
+      "id": "rumour-002",
+      "title": "Doom accuses the heroes of living stolen lives",
+      "shortTitle": "Doom's 'stolen lives' accusation",
+      "category": "doctor-doom",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "high",
+      "firstReportedDate": "2026-07-25",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Officially shown footage includes Doom telling the heroes that they have lived 'stolen lives' and must give them back.",
+      "detailedExplanation": "The line was reported from the exclusive San Diego Comic-Con footage and discussed in later trailer analysis. It is a real piece of dialogue, but its meaning is unresolved. It may refer to time travel, the restoration of lives after the Blip, incursions or a broader judgment about the heroes' interventions in reality. The quote is official evidence; any explanation is theory until the film clarifies it.",
+      "evidence": [
+        "TheWrap reported the line from Marvel's July 2026 Hall H footage.",
+        "November 2026 trailer coverage discussed the accusation in relation to the Avengers' past choices."
+      ],
+      "counterEvidence": [
+        "No official synopsis explains the phrase's precise meaning.",
+        "A trailer line can be edited out of its original context."
+      ],
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Steve Rogers",
+        "Reed Richards",
+        "Thor",
+        "Sam Wilson"
+      ],
+      "relatedProjects": [
+        "Avengers: Endgame",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "The Avengers' time-heist in Avengers: Endgame",
+        "Steve Rogers returning the Infinity Stones"
+      ],
+      "sourceCredibility": 4,
+      "confidence": "high",
+      "confidenceExplanation": "The dialogue is directly reported from an official presentation; interpretation is not confirmed.",
+      "sources": [
+        {
+          "publisher": "TheWrap",
+          "author": "Jeremy Fuster",
+          "publishedDate": "2026-07-25",
+          "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+          "sourceType": "original-report",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "The National",
+          "author": null,
+          "publishedDate": "2026-11-24",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/24/avengers-doomsday-trailer-takeaways-avengers-x-men-fantastic-four/",
+          "sourceType": "trailer-analysis",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-001",
+        "rumour-008"
+      ],
+      "editorialNotes": "Keep the quote separate from theories about its meaning."
+    },
+    {
+      "id": "rumour-003",
+      "title": "Doom may see himself as the only person able to save the multiverse",
+      "shortTitle": "Doom as a would-be saviour",
+      "category": "doctor-doom",
+      "type": "fan-theory",
+      "status": "unverified",
+      "spoilerLevel": "high",
+      "firstReportedDate": "2024-07-27",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "A fan interpretation is that Doom believes he must impose order to prevent multiversal collapse, even if his methods are authoritarian.",
+      "detailedExplanation": "The theory draws on Doom's comic history, particularly stories in which he attempts to impose order on a collapsing multiverse, and the official Doomsday premise about three universes colliding with an existential threat. The Russos' involvement in both Doomsday and Secret Wars and the 'stolen lives' line make a Doom-centred multiversal crisis plausible. Marvel has not confirmed a benevolent motivation or a direct adaptation of a specific comic arc.",
+      "evidence": [
+        "The official synopsis describes an existential threat and heroes from three universes.",
+        "The 'stolen lives' line gives Doom an ideological grievance.",
+        "The Russos direct both Doomsday and Secret Wars."
+      ],
+      "counterEvidence": [
+        "Comic plots are not proof of the film's plot.",
+        "Doom may be primarily self-serving rather than a tragic saviour.",
+        "The synopsis does not name incursions or Battleworld."
+      ],
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Loki",
+        "Doctor Strange",
+        "Franklin Richards"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Avengers: Time Runs Out (comics)"
+      ],
+      "relatedMcuEvents": [
+        "Loki season 2 finale",
+        "Doctor Strange in the Multiverse of Madness"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "Interpretive theory supported by official premise details and comic parallels, not a reported leak.",
+      "sources": [
+        {
+          "publisher": "Disney Movies",
+          "author": null,
+          "publishedDate": "2026-12-04",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "The Direct",
+          "author": null,
+          "publishedDate": "2026-09-27",
+          "url": "https://thedirect.com/article/russo-brothers-doctor-doom-avengers-doomsday-statement",
+          "sourceType": "interview-and-comics-context",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-002",
+        "rumour-009"
+      ],
+      "editorialNotes": "Explicitly label this as fan interpretation."
+    },
+    {
+      "id": "rumour-004",
+      "title": "Elizabeth Olsen said she was not in Avengers: Doomsday",
+      "shortTitle": "Wanda's absence was publicly indicated",
+      "category": "avengers-returning",
+      "type": "officially-confirmed",
+      "status": "confirmed-as-of-interview",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2025-11-12",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "In a November 2025 interview, Elizabeth Olsen said she was not in Doomsday and did not know when Wanda Maximoff would return.",
+      "detailedExplanation": "The Playlist reported that Olsen directly said she was not in Doomsday while promoting Eternity. She expressed affection for Wanda and willingness to return, but said she had no answer about how or when the character might reappear. This is strong evidence of Olsen's stated understanding at that time, not an immutable guarantee against an uncredited cameo or later production change.",
+      "evidence": [
+        "The Playlist published a direct interview with Olsen on November 12, 2025.",
+        "Olsen said she was not in Doomsday and did not know when Wanda would return."
+      ],
+      "counterEvidence": [
+        "An actor's statement can become outdated if plans change.",
+        "The statement does not address archival footage or later reshoots."
+      ],
+      "relatedCharacters": [
+        "Wanda Maximoff",
+        "Elizabeth Olsen"
+      ],
+      "relatedProjects": [
+        "WandaVision",
+        "Doctor Strange in the Multiverse of Madness",
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [
+        "Wanda's apparent fate at the end of Doctor Strange in the Multiverse of Madness"
+      ],
+      "sourceCredibility": 4,
+      "confidence": "high",
+      "confidenceExplanation": "Direct interview statement reported by the outlet that conducted the interview; time-specific rather than permanent.",
+      "sources": [
+        {
+          "publisher": "The Playlist",
+          "author": "Edward Davis",
+          "publishedDate": "2025-11-12",
+          "url": "https://theplaylist.net/elizabeth-olsen-says-shes-not-in-avengers-doomsday-doesnt-know-when-wanda-returns-talks-projects-by-todd-solondz-more-20251112/",
+          "sourceType": "interview",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-005"
+      ],
+      "editorialNotes": "This records what Olsen said in 2025, not an absolute claim about every possible cut."
+    },
+    {
+      "id": "rumour-005",
+      "title": "Wanda may appear in a post-credit scene despite Olsen's earlier denial",
+      "shortTitle": "A possible Wanda stinger",
+      "category": "avengers-returning",
+      "type": "reported-rumour",
+      "status": "unverified",
+      "spoilerLevel": "extreme",
+      "firstReportedDate": "2026-10-31",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "A low-confidence online rumour alleges a Scarlet Witch appearance in a post-credit scene.",
+      "detailedExplanation": "A late-2026 rumour roundup notes a post-credit claim, but the available reporting does not establish a named original source, production document or independently corroborated witness. It conflicts with Olsen's November 2025 statement. No official cast announcement or promotional material used here establishes a Wanda appearance. It is retained as circulating chatter, not as a credible scoop.",
+      "evidence": [
+        "A late-2026 rumour roundup notes the post-credit claim."
+      ],
+      "counterEvidence": [
+        "Olsen publicly said she was not in Doomsday in November 2025.",
+        "Wanda is absent from the official Disney cast listing used for this snapshot.",
+        "No original insider post or independent corroboration was located."
+      ],
+      "relatedCharacters": [
+        "Wanda Maximoff",
+        "Elizabeth Olsen"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "Wanda's apparent fate in Doctor Strange in the Multiverse of Madness"
+      ],
+      "sourceCredibility": 1,
+      "confidence": "very-low",
+      "confidenceExplanation": "No verifiable primary source; conflicts with the actor's direct statement.",
+      "sources": [
+        {
+          "publisher": "Kousatsu Note",
+          "author": null,
+          "publishedDate": "2026-10-31",
+          "url": "https://kousatsunote.com/en/mcu/doomsday-rumors/",
+          "sourceType": "rumour-roundup",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "The Playlist",
+          "author": "Edward Davis",
+          "publishedDate": "2025-11-12",
+          "url": "https://theplaylist.net/elizabeth-olsen-says-shes-not-in-avengers-doomsday-doesnt-know-when-wanda-returns-talks-projects-by-todd-solondz-more-20251112/",
+          "sourceType": "interview",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-004"
+      ],
+      "editorialNotes": "Extreme spoiler label; keep out of spoiler-free summaries."
+    },
+    {
+      "id": "rumour-006",
+      "title": "The film brings together Avengers, Fantastic Four, X-Men and Wakandan characters",
+      "shortTitle": "Three universes collide",
+      "category": "story-plot",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2025-03-26",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Marvel's official synopsis says heroes from three distinct universes are on a collision course, and the announced ensemble spans MCU heroes, Fantastic Four, legacy X-Men and Wakandan characters.",
+      "detailedExplanation": "Disney's official cast announcements and film page confirm a large ensemble. The synopsis explicitly says heroes from three distinct universes will collide. It does not fully identify the three universes, nor does cast membership confirm individual arcs, alliances or screen time.",
+      "evidence": [
+        "Disney's official film page publishes the synopsis, release date, directors and cast.",
+        "Disney announced the initial ensemble on March 26, 2025.",
+        "Disney's 2026 Comic-Con announcement added further cast information, including Hayley Atwell as Peggy Carter."
+      ],
+      "counterEvidence": [
+        "The universe-to-character mapping is not fully specified in the synopsis.",
+        "A cast list does not confirm every actor has a substantial role."
+      ],
+      "relatedCharacters": [
+        "Sam Wilson",
+        "Thor",
+        "Steve Rogers",
+        "Reed Richards",
+        "Sue Storm",
+        "Professor X",
+        "Magneto",
+        "Cyclops",
+        "Shuri",
+        "Namor"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Fantastic Four: First Steps",
+        "X-Men films",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "The multiverse storyline across the MCU"
+      ],
+      "sourceCredibility": 5,
+      "confidence": "high",
+      "confidenceExplanation": "The premise and ensemble are official studio information; no speculative interpretation is included.",
+      "sources": [
+        {
+          "publisher": "Disney Movies",
+          "author": null,
+          "publishedDate": "2026-12-04",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "The Walt Disney Company",
+          "author": "Zach Johnson",
+          "publishedDate": "2025-03-26",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "The Walt Disney Company",
+          "author": null,
+          "publishedDate": "2026-07-25",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-007",
+        "rumour-008",
+        "rumour-009"
+      ],
+      "editorialNotes": "Official confirmation of a collision does not confirm its mechanism."
+    },
+    {
+      "id": "rumour-007",
+      "title": "Multiple Fox-era X-Men return in legacy roles",
+      "shortTitle": "Legacy X-Men return",
+      "category": "x-men-legacy",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2025-03-26",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Marvel's official cast announcements confirm Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer, Alan Cumming, Rebecca Romijn and Channing Tatum in returning X-Men-associated roles.",
+      "detailedExplanation": "The official cast list includes performers associated with Professor X, Magneto, Cyclops, Beast, Nightcrawler, Mystique and Gambit. This confirms participation and publicly identified roles, not a specific Fox continuity event or scenes shared with every MCU hero.",
+      "evidence": [
+        "Disney announced the initial cast on March 26, 2025.",
+        "Disney+ cast guide identifies the actors' character roles."
+      ],
+      "counterEvidence": [
+        "The exact continuity and backstory of each returning character depend on the film.",
+        "This does not confirm Hugh Jackman's Wolverine or Halle Berry's Storm."
+      ],
+      "relatedCharacters": [
+        "Professor X",
+        "Magneto",
+        "Cyclops",
+        "Beast",
+        "Nightcrawler",
+        "Mystique",
+        "Gambit"
+      ],
+      "relatedProjects": [
+        "X-Men films",
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [
+        "Marvel Studios' integration of legacy Marvel film continuities"
+      ],
+      "sourceCredibility": 5,
+      "confidence": "high",
+      "confidenceExplanation": "The actors and participation were announced by Disney/Marvel; story details remain unknown.",
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": "Zach Johnson",
+          "publishedDate": "2025-03-26",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "Disney+",
+          "author": null,
+          "publishedDate": "2026-12-02",
+          "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-006",
+        "rumour-011"
+      ],
+      "editorialNotes": "Do not infer Wolverine, Storm or Deadpool participation from the presence of other Fox-era actors."
+    },
+    {
+      "id": "rumour-008",
+      "title": "The Avengers' Endgame choices may have contributed to the crisis",
+      "shortTitle": "Endgame's choices have consequences",
+      "category": "story-plot",
+      "type": "fan-theory",
+      "status": "unverified",
+      "spoilerLevel": "high",
+      "firstReportedDate": "2026-11-23",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "The final trailer invites the interpretation that the Avengers' time-heist and Steve Rogers' choices may connect to the multiversal crisis.",
+      "detailedExplanation": "Coverage of the final trailer describes Steve reflecting that the heroes did what was necessary to make the world right but did not understand the consequences. The trailer also features Doom's 'stolen lives' accusation. These elements encourage a connection to Endgame's time travel and restoration of lives, but no official source confirms a causal chain. It may be a thematic callback rather than a literal explanation.",
+      "evidence": [
+        "The final trailer uses dialogue about consequences following past choices.",
+        "Doom's reported accusation references 'stolen lives'.",
+        "Endgame established extensive time travel and alternate timelines."
+      ],
+      "counterEvidence": [
+        "Trailer editing can juxtapose dialogue and images without establishing causation.",
+        "The official synopsis does not mention Endgame, time travel or incursions.",
+        "The threat may have another source."
+      ],
+      "relatedCharacters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "Victor von Doom",
+        "Loki",
+        "Reed Richards"
+      ],
+      "relatedProjects": [
+        "Avengers: Endgame",
+        "Loki",
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [
+        "The Time Heist",
+        "Steve Rogers returning the Infinity Stones",
+        "Steve remaining in the past with Peggy"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "Trailer observations are real; the proposed causal link is interpretation.",
+      "sources": [
+        {
+          "publisher": "Radio Times",
+          "author": "Patrick Cremona",
+          "publishedDate": "2026-11-23",
+          "url": "https://www.radiotimes.com/movies/scifi/avengers-doomsday-final-trailer-steve-rogers-newsupdate",
+          "sourceType": "trailer-analysis",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "The National",
+          "author": null,
+          "publishedDate": "2026-11-24",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/24/avengers-doomsday-trailer-takeaways-avengers-x-men-fantastic-four/",
+          "sourceType": "trailer-analysis",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-002",
+        "rumour-006",
+        "rumour-009"
+      ],
+      "editorialNotes": "Label as trailer interpretation, not a plot leak."
+    },
+    {
+      "id": "rumour-009",
+      "title": "Incursions may be the mechanism behind the universe collision",
+      "shortTitle": "Incursions drive the collision",
+      "category": "story-plot",
+      "type": "prediction",
+      "status": "unverified",
+      "spoilerLevel": "high",
+      "firstReportedDate": "2024-07-27",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "A reasonable prediction is that incursions or an equivalent multiversal-collapse mechanism bring the three universes into conflict.",
+      "detailedExplanation": "The MCU introduced incursions in Doctor Strange in the Multiverse of Madness, while Loki season 2 explored instability in branching timelines. Marvel's official synopsis promises a collision between heroes from three universes and an existential threat. Secret Wars comics offer a precedent. The official synopsis does not use the term incursions, and the film may use another mechanism.",
+      "evidence": [
+        "Doctor Strange in the Multiverse of Madness explains incursions.",
+        "Loki season 2 depicts multiversal instability.",
+        "The official Doomsday synopsis confirms a three-universe collision.",
+        "The Russos direct Secret Wars."
+      ],
+      "counterEvidence": [
+        "Marketing has not officially named incursions as the mechanism.",
+        "The collision could be caused by Doom, a temporal event, a device or another phenomenon."
+      ],
+      "relatedCharacters": [
+        "Loki",
+        "Doctor Strange",
+        "Victor von Doom",
+        "Reed Richards",
+        "Steve Rogers"
+      ],
+      "relatedProjects": [
+        "Loki season 2",
+        "Doctor Strange in the Multiverse of Madness",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "The TVA and branching timelines",
+        "The incursion explanation in Multiverse of Madness"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "Evidence-based prediction grounded in established MCU mechanics and the official premise, not a sourced leak.",
+      "sources": [
+        {
+          "publisher": "Disney Movies",
+          "author": null,
+          "publishedDate": "2026-12-04",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-006",
+        "rumour-008",
+        "rumour-010"
+      ],
+      "editorialNotes": "Keep distinct from the confirmed three-universe collision."
+    },
+    {
+      "id": "rumour-010",
+      "title": "Doom may gain control over a remade reality before Secret Wars",
+      "shortTitle": "Doom sets up Secret Wars",
+      "category": "doctor-doom",
+      "type": "prediction",
+      "status": "unverified",
+      "spoilerLevel": "extreme",
+      "firstReportedDate": "2024-07-27",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Doom may emerge from Doomsday with control over a remade reality or a decisive advantage that leads into Secret Wars.",
+      "detailedExplanation": "Marvel announced the Russos to direct both films, and Doom is the central antagonist named in the title and marketing. The comics offer a precedent in which Doom becomes central to the Battleworld-era Secret Wars narrative. One plausible structure is for Doomsday to end with a catastrophic compromise or a reality-altering victory for Doom, leaving Secret Wars to resolve the new order. This is a prediction, not a leak.",
+      "evidence": [
+        "The same directors are attached to both films.",
+        "Doom is the film's named antagonist and marketing focus.",
+        "Secret Wars comics provide a narrative precedent."
+      ],
+      "counterEvidence": [
+        "Marvel has not confirmed Battleworld or Doom ruling a remade reality.",
+        "The MCU may substantially change the comic storyline.",
+        "No official synopsis discloses the ending."
+      ],
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Loki",
+        "Franklin Richards",
+        "Sam Wilson"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Secret Wars (2015 comics)"
+      ],
+      "relatedMcuEvents": [
+        "The multiverse storyline"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "The sequel relationship is official; the ending prediction is based on narrative structure and comics.",
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": null,
+          "publishedDate": "2024-07-27",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-003",
+        "rumour-009",
+        "rumour-017"
+      ],
+      "editorialNotes": "Extreme-spoiler prediction; keep the short summary non-specific."
+    },
+    {
+      "id": "rumour-011",
+      "title": "Tobey Maguire's Spider-Man and other legacy characters may appear in the opening",
+      "shortTitle": "A possible legacy-universe opening",
+      "category": "spider-man-legacy",
+      "type": "alleged-leak",
+      "status": "unverified",
+      "spoilerLevel": "extreme",
+      "firstReportedDate": "2026-05-08",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "An anonymous alleged plot document and later online retellings claim that the opening involves a multiversal battle featuring legacy Spider-Man and Fox-era characters.",
+      "detailedExplanation": "An alleged plot leak circulated online and was discussed by fan and entertainment sites. A report describes a purported opening involving Tobey Maguire's Spider-Man, Wolverine and Deadpool. The source chain is weak: the underlying document is anonymous, unauthenticated and repeated by secondary outlets. A later rumour-tracking report warns that a prominent viral version had parody/satire provenance. This is an alleged leak, not reliable reporting.",
+      "evidence": [
+        "A 9to5Marvel article documents circulation of an alleged plot document.",
+        "A later tracker distinguishes named scooper claims from anonymous or parody-origin posts."
+      ],
+      "counterEvidence": [
+        "No Marvel announcement confirms Tobey Maguire, Hugh Jackman or Ryan Reynolds in the Doomsday cast.",
+        "The source document has no verified author or chain of custody.",
+        "Some viral versions were traced to a parody/satire account.",
+        "The public Disney cast list does not include these actors."
+      ],
+      "relatedCharacters": [
+        "Tobey Maguire's Spider-Man",
+        "Hugh Jackman's Wolverine",
+        "Deadpool",
+        "Magneto",
+        "Doctor Doom"
+      ],
+      "relatedProjects": [
+        "Spider-Man trilogy (Sam Raimi)",
+        "Deadpool & Wolverine",
+        "X-Men films",
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [
+        "The multiverse and incursions"
+      ],
+      "sourceCredibility": 1,
+      "confidence": "very-low",
+      "confidenceExplanation": "Anonymous leak material is not authenticated; some viral derivatives have dubious provenance.",
+      "sources": [
+        {
+          "publisher": "9to5Marvel",
+          "author": null,
+          "publishedDate": "2026-05-08",
+          "url": "https://www.9to5marvel.com/full-avengers-doomsday-story-just-leaked-plot-breakdown-analysis/",
+          "sourceType": "secondary-leak-coverage",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "9to5Marvel",
+          "author": null,
+          "publishedDate": "2026-11-30",
+          "url": "https://www.9to5marvel.com/avengers-doomsday-test-screening-reactions/",
+          "sourceType": "fact-check-and-rumour-tracking",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-007",
+        "rumour-009"
+      ],
+      "editorialNotes": "Very low confidence. Do not reproduce alleged death sequences or ending details in short-form UI."
+    },
+    {
+      "id": "rumour-012",
+      "title": "Deadpool and Wolverine remain unconfirmed for Doomsday",
+      "shortTitle": "Deadpool and Wolverine remain unconfirmed",
+      "category": "spider-man-legacy",
+      "type": "reported-rumour",
+      "status": "unverified",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2026-07-25",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "TheWrap's Comic-Con coverage said Deadpool was apparently not making a Doomsday debut; neither Ryan Reynolds nor Hugh Jackman appears on the official cast list.",
+      "detailedExplanation": "TheWrap reported a humorous Deadpool appearance during the July 2026 Hall H event and described him as apparently not appearing in Doomsday. Other late-2026 rumour roundups relay a scooper claim that Reynolds and Jackman may appear across Doomsday and Secret Wars, but it is unverified and does not specify which film. The correct status is unresolved, not confirmed absence or confirmed appearance.",
+      "evidence": [
+        "TheWrap's Comic-Con report says Deadpool is apparently not making his Avengers debut in Doomsday.",
+        "The official Disney cast listing does not include Reynolds or Jackman."
+      ],
+      "counterEvidence": [
+        "A public cast list may omit surprise cameos.",
+        "A competing scooper claim suggests appearances across Doomsday and Secret Wars, without strong corroboration."
+      ],
+      "relatedCharacters": [
+        "Deadpool",
+        "Wolverine",
+        "Victor von Doom"
+      ],
+      "relatedProjects": [
+        "Deadpool & Wolverine",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "Deadpool & Wolverine's multiverse storyline"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "TheWrap's reporting is identifiable but not a formal studio denial; the competing scooper claim is weak.",
+      "sources": [
+        {
+          "publisher": "TheWrap",
+          "author": "Jeremy Fuster",
+          "publishedDate": "2026-07-25",
+          "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+          "sourceType": "original-report",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "Disney Movies",
+          "author": null,
+          "publishedDate": "2026-12-04",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "9to5Marvel",
+          "author": null,
+          "publishedDate": "2026-11-30",
+          "url": "https://www.9to5marvel.com/avengers-doomsday-cast-list-confirmed/",
+          "sourceType": "rumour-roundup",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-011"
+      ],
+      "editorialNotes": "Do not label either actor definitively absent based only on the cast list."
+    },
+    {
+      "id": "rumour-013",
+      "title": "Doomsday entered production before the screenplay was fully finished",
+      "shortTitle": "An evolving screenplay",
+      "category": "production-release",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "low",
+      "firstReportedDate": "2026-09-02",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "The Russo brothers acknowledged that Doomsday began shooting without a completed screenplay and described their script as an evolving process.",
+      "detailedExplanation": "In an Associated Press interview reported by Variety and TheWrap, Joe Russo said the directors view the screenplay as a living organism and work through rehearsal and improvisation. The reporting contextualised the change from the planned Kang Dynasty project to Doomsday after Marvel's creative pivot. This confirms an unfinished screenplay at the start of filming; it does not prove the production was chaotic or that the final story lacked structure.",
+      "evidence": [
+        "Variety reported Joe Russo's explanation on September 3, 2026.",
+        "TheWrap independently reported the AP interview and quoted the same explanation."
+      ],
+      "counterEvidence": [
+        "The directors framed the process as intentional and collaborative.",
+        "Script development during production does not establish a lack of final narrative coherence."
+      ],
+      "relatedCharacters": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Stephen McFeely",
+        "Michael Waldron"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "The Kang Dynasty",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "Marvel's shift away from the planned Kang-led Avengers film"
+      ],
+      "sourceCredibility": 4,
+      "confidence": "high",
+      "confidenceExplanation": "Directors' comments were reported from an AP interview by established entertainment outlets.",
+      "sources": [
+        {
+          "publisher": "Variety",
+          "author": null,
+          "publishedDate": "2026-09-03",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-shot-without-finished-script-russo-bros-defend-39936/",
+          "sourceType": "interview-report",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "TheWrap",
+          "author": "Jacob Bryant",
+          "publishedDate": "2026-09-02",
+          "url": "https://www.thewrap.com/creative-content/movies/russo-brothers-defend-avengers-doomsday-unfinished-script/",
+          "sourceType": "interview-report",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-014"
+      ],
+      "editorialNotes": "Avoid the misleading shorthand 'filmed with no script'."
+    },
+    {
+      "id": "rumour-014",
+      "title": "Reshoots reportedly continued into late August",
+      "shortTitle": "Late-stage additional photography",
+      "category": "production-release",
+      "type": "reported-rumour",
+      "status": "unverified",
+      "spoilerLevel": "low",
+      "firstReportedDate": "2026-08-28",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Scooper Daniel Richtman reportedly said reshoots were still taking place in late August 2026.",
+      "detailedExplanation": "A 9to5Marvel report attributes the statement to Daniel Richtman's Patreon-fed social feed, saying Doomsday reshoots were ongoing while Secret Wars was expected to begin principal photography. A September report later said reshoots had wrapped, but the accessible evidence is secondary reporting of an insider post rather than a studio statement. Additional photography is common and does not by itself establish major production trouble.",
+      "evidence": [
+        "9to5Marvel attributes the reshoot statement to Daniel Richtman and dates it August 28, 2026.",
+        "A September 2026 report says reshoots had wrapped."
+      ],
+      "counterEvidence": [
+        "No official Marvel statement confirms the dates or scope.",
+        "The claim relies on one insider post relayed by a secondary outlet.",
+        "Reshoots are routine and do not necessarily imply trouble."
+      ],
+      "relatedCharacters": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [],
+      "sourceCredibility": 2,
+      "confidence": "low",
+      "confidenceExplanation": "An identifiable scooper is cited, but the original post is not publicly accessible in this research record and there is no official corroboration.",
+      "sources": [
+        {
+          "publisher": "9to5Marvel",
+          "author": null,
+          "publishedDate": "2026-08-28",
+          "url": "https://www.9to5marvel.com/avengers-doomsday-reshoots-still-going-secret-wars-starts/",
+          "sourceType": "insider-report-relay",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "ComicBookMovie",
+          "author": "JoshWilding",
+          "publishedDate": "2026-09-07",
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-test-screening-report-reveals-runtime-and-how-it-compares-to-avengers-endgame-a229764",
+          "sourceType": "production-report",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [
+        "rumour-013"
+      ],
+      "editorialNotes": "Do not equate reshoots with a troubled production absent stronger evidence."
+    },
+    {
+      "id": "rumour-015",
+      "title": "Runtime reports converged around two and a half hours",
+      "shortTitle": "Runtime near 150 minutes",
+      "category": "production-release",
+      "type": "reported-rumour",
+      "status": "reported",
+      "spoilerLevel": "low",
+      "firstReportedDate": "2026-09-30",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Anthony Russo described the film as roughly two and a half hours; December 3 coverage reported a 151-minute BBFC listing.",
+      "detailedExplanation": "The director's own approximate description is the strongest evidence. A December 3 report says the British Board of Film Classification listed 151 minutes. Earlier 165-minute and longer claims circulated but were superseded by the later reported certification. Treat 151 minutes as the reported runtime at the cutoff, with the caveat that the precise certification record was not independently opened in this research pass.",
+      "evidence": [
+        "Anthony Russo reportedly told Fandango the film was 'a two-and-a-half-hour movie, or so'.",
+        "December 3, 2026 coverage reports a BBFC listing of 151 minutes."
+      ],
+      "counterEvidence": [
+        "The exact certification record is relayed through secondary coverage here.",
+        "Earlier runtime estimates varied, showing pre-release listings can change."
+      ],
+      "relatedCharacters": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [],
+      "sourceCredibility": 3,
+      "confidence": "medium",
+      "confidenceExplanation": "The director's approximate comment is strong primary evidence; exact 151-minute figure is reported second-hand from a ratings-board listing.",
+      "sources": [
+        {
+          "publisher": "GamesRadar+",
+          "author": null,
+          "publishedDate": "2026-09-30",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-directors-explain-why-the-runtime-isnt-a-3-hour-epic-like-endgame/",
+          "sourceType": "interview-report",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "ComicBook.com",
+          "author": null,
+          "publishedDate": "2026-12-03",
+          "url": "https://comicbook.com/movies/news/avengers-doomsdays-final-runtime-confirmed-and-its-not-as-long-as-we-expected/",
+          "sourceType": "ratings-board-report",
+          "isOriginalSource": false
+        }
+      ],
+      "connectedRumours": [],
+      "editorialNotes": "Do not continue displaying earlier 165-minute estimates as current."
+    },
+    {
+      "id": "rumour-016",
+      "title": "Steve Rogers returns with Peggy Carter and a family life",
+      "shortTitle": "Steve Rogers returns",
+      "category": "avengers-returning",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2025-12-01",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Official teasers and the final trailer show Chris Evans returning as Steve Rogers and Hayley Atwell as Peggy Carter, with footage depicting them as parents.",
+      "detailedExplanation": "Disney's July 2026 Comic-Con announcement confirmed Atwell's return as Peggy. The final trailer shows Steve and Peggy in a domestic setting with a child. This confirms the family context shown in promotional footage, but not the full circumstances of Steve's return or the child's eventual role.",
+      "evidence": [
+        "Marvel's official teaser campaign featured Steve Rogers.",
+        "Disney's July 25, 2026 Comic-Con announcement confirmed Hayley Atwell as Peggy Carter.",
+        "The November 2026 final trailer depicts Steve, Peggy and their child."
+      ],
+      "counterEvidence": [
+        "Trailer footage is edited and does not reveal the full chronology.",
+        "The child's appearance does not establish a major plot role."
+      ],
+      "relatedCharacters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "Victor von Doom"
+      ],
+      "relatedProjects": [
+        "Avengers: Endgame",
+        "Avengers: Doomsday"
+      ],
+      "relatedMcuEvents": [
+        "Steve Rogers' ending in Avengers: Endgame"
+      ],
+      "sourceCredibility": 5,
+      "confidence": "high",
+      "confidenceExplanation": "Marvel/Disney confirmed the actors and released the promotional footage.",
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": null,
+          "publishedDate": "2026-07-25",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "ABC News",
+          "author": "Kelly McCarthy",
+          "publishedDate": "2026-11-25",
+          "url": "https://abcnews.com/amp/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
+          "sourceType": "trailer-report",
+          "isOriginalSource": false
+        },
+        {
+          "publisher": "Marvel Entertainment",
+          "author": null,
+          "publishedDate": "2026-07-20",
+          "url": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "sourceType": "official-trailer",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-008",
+        "rumour-009"
+      ],
+      "editorialNotes": "Steve and Peggy's presence is confirmed; a causal link to the multiversal crisis is a separate theory."
+    },
+    {
+      "id": "rumour-017",
+      "title": "Doomsday is positioned as a connected event with Secret Wars",
+      "shortTitle": "A two-film multiverse event",
+      "category": "story-plot",
+      "type": "officially-confirmed",
+      "status": "confirmed",
+      "spoilerLevel": "medium",
+      "firstReportedDate": "2024-07-27",
+      "lastUpdatedDate": "2026-12-04",
+      "claim": "Marvel announced the Russo brothers would direct both Doomsday and Secret Wars, positioning the films as connected franchise events.",
+      "detailedExplanation": "Disney's July 2024 announcement confirmed the Russo brothers' return for both films. This establishes a deliberate creative and franchise connection, but does not guarantee a literal cliffhanger or that Secret Wars begins immediately after Doomsday ends.",
+      "evidence": [
+        "Disney announced both films and the directors in July 2024.",
+        "The official Doomsday film page identifies the Russo brothers as directors."
+      ],
+      "counterEvidence": [
+        "A shared director does not prove a direct cliffhanger.",
+        "The available official synopsis does not disclose Secret Wars' detailed plot."
+      ],
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Loki",
+        "Sam Wilson"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "relatedMcuEvents": [
+        "The MCU multiverse saga"
+      ],
+      "sourceCredibility": 5,
+      "confidence": "high",
+      "confidenceExplanation": "The two-film directing commitment is official studio information; any specific cliffhanger remains speculative.",
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": null,
+          "publishedDate": "2024-07-27",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ],
+      "connectedRumours": [
+        "rumour-010"
+      ],
+      "editorialNotes": "Confirmed franchise structure, not a plot spoiler."
+    }
+  ],
+  "predictions": [
+    {
+      "id": "prediction-001",
+      "title": "Doom's endgame involves imposing order on a collapsing multiverse",
+      "category": "doctor-doom",
+      "type": "prediction",
+      "spoilerLevel": "extreme",
+      "claim": "Doom argues that the multiverse cannot survive without a single controlling will, and his solution is morally compromised.",
+      "reasoning": [
+        "The official synopsis promises an existential threat and a collision of three universes.",
+        "Doom's 'stolen lives' accusation suggests an ideological grievance.",
+        "Secret Wars comics provide a precedent for Doom attempting to preserve reality through domination."
+      ],
+      "counterArguments": [
+        "Marvel may use a different motivation or avoid a direct comic adaptation.",
+        "No official synopsis confirms incursions or a reality ruled by Doom."
+      ],
+      "confidence": "medium",
+      "sourceCredibility": 3,
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Loki"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Secret Wars (2015 comics)"
+      ],
+      "sources": [
+        {
+          "publisher": "Disney Movies",
+          "author": null,
+          "publishedDate": "2026-12-04",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "sourceType": "official",
+          "isOriginalSource": true
+        },
+        {
+          "publisher": "TheWrap",
+          "author": "Jeremy Fuster",
+          "publishedDate": "2026-07-25",
+          "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+          "sourceType": "original-report",
+          "isOriginalSource": true
+        }
+      ]
+    },
+    {
+      "id": "prediction-002",
+      "title": "The Fantastic Four become the emotional bridge between Doom and the Avengers",
+      "category": "fantastic-four",
+      "type": "prediction",
+      "spoilerLevel": "high",
+      "claim": "Reed and Sue provide the personal context needed to explain Doom, while the wider hero coalition supplies the conflict.",
+      "reasoning": [
+        "Officially shown footage connects Victor's past to Reed and Sue.",
+        "All four Fantastic Four members are officially announced.",
+        "The official synopsis frames multiple universes and teams colliding."
+      ],
+      "counterArguments": [
+        "The Fantastic Four may have limited screen time despite marketing prominence.",
+        "Doom's past could be revealed through another character or flashback."
+      ],
+      "confidence": "medium",
+      "sourceCredibility": 3,
+      "relatedCharacters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm"
+      ],
+      "relatedProjects": [
+        "Fantastic Four: First Steps",
+        "Avengers: Doomsday"
+      ],
+      "sources": [
+        {
+          "publisher": "TheWrap",
+          "author": "Jeremy Fuster",
+          "publishedDate": "2026-07-25",
+          "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+          "sourceType": "original-report",
+          "isOriginalSource": true
+        }
+      ]
+    },
+    {
+      "id": "prediction-003",
+      "title": "Doomsday ends with an incomplete victory that leads into Secret Wars",
+      "category": "story-plot",
+      "type": "prediction",
+      "spoilerLevel": "extreme",
+      "claim": "The heroes may prevent one immediate disaster but leave the multiverse changed or unstable for Secret Wars.",
+      "reasoning": [
+        "Marvel positioned Secret Wars as the companion Avengers film.",
+        "The premise involves an existential multiversal threat.",
+        "A two-film structure gives the sequel a reason to escalate the conflict."
+      ],
+      "counterArguments": [
+        "The films could tell more independent stories.",
+        "Marvel has not confirmed a cliffhanger, loss or ending."
+      ],
+      "confidence": "medium",
+      "sourceCredibility": 3,
+      "relatedCharacters": [
+        "Sam Wilson",
+        "Steve Rogers",
+        "Victor von Doom",
+        "Loki"
+      ],
+      "relatedProjects": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars"
+      ],
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": null,
+          "publishedDate": "2024-07-27",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ]
+    },
+    {
+      "id": "prediction-004",
+      "title": "Legacy X-Men play a meaningful role in the multiversal conflict",
+      "category": "x-men-legacy",
+      "type": "prediction",
+      "spoilerLevel": "high",
+      "claim": "The returning Fox-era X-Men may represent one of the universes at risk and play a meaningful role beyond brief cameos.",
+      "reasoning": [
+        "Multiple legacy X-Men actors are officially announced.",
+        "The official synopsis specifies three distinct universes.",
+        "The ensemble marketing suggests a broad crossover."
+      ],
+      "counterArguments": [
+        "Cast size does not establish screen time.",
+        "Some performers may appear briefly or in one sequence."
+      ],
+      "confidence": "medium",
+      "sourceCredibility": 3,
+      "relatedCharacters": [
+        "Professor X",
+        "Magneto",
+        "Cyclops",
+        "Beast",
+        "Nightcrawler",
+        "Mystique",
+        "Gambit"
+      ],
+      "relatedProjects": [
+        "X-Men films",
+        "Avengers: Doomsday"
+      ],
+      "sources": [
+        {
+          "publisher": "The Walt Disney Company",
+          "author": "Zach Johnson",
+          "publishedDate": "2025-03-26",
+          "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+          "sourceType": "official",
+          "isOriginalSource": true
+        }
+      ]
+    }
+  ],
+  "debunkedClaims": [
+    {
+      "id": "debunked-001",
+      "title": "A viral post's purported opening-sequence leak had parody provenance",
+      "claim": "A viral post described a specific opening battle and was reposted as though it came from a genuine test-screening leak.",
+      "whyDebunked": "A later rumour-tracking investigation traced a prominent viral version to an account whose bio described it as parody/satire. No named screening attendee, verifiable source document or independent confirmation was supplied. This debunks that post's claimed provenance, not every possible version of an opening-scene rumour.",
+      "firstReportedDate": "2026-10-12",
+      "lastUpdatedDate": "2026-11-30",
+      "sources": [
+        {
+          "publisher": "9to5Marvel",
+          "author": null,
+          "publishedDate": "2026-11-30",
+          "url": "https://www.9to5marvel.com/avengers-doomsday-test-screening-reactions/",
+          "sourceType": "fact-check",
+          "isOriginalSource": false
+        }
+      ],
+      "relatedRumours": [
+        "rumour-011"
+      ],
+      "sourceCredibility": 3,
+      "confidence": "high"
+    }
+  ],
+  "officiallyConfirmedInformation": [
+    {
+      "id": "official-001",
+      "title": "Robert Downey Jr. plays Victor von Doom",
+      "date": "2024-07-27",
+      "details": "Marvel announced Downey's return in a new role as Victor von Doom, not Tony Stark/Iron Man.",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/"
+    },
+    {
+      "id": "official-002",
+      "title": "The Russo brothers direct Doomsday and Secret Wars",
+      "date": "2024-07-27",
+      "details": "Anthony and Joe Russo were announced as directors of both films; Stephen McFeely was named as screenwriter at that time.",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/"
+    },
+    {
+      "id": "official-003",
+      "title": "Initial ensemble cast announced",
+      "date": "2025-03-26",
+      "details": "Disney announced production and a large ensemble spanning MCU characters, Fantastic Four actors and legacy X-Men performers.",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/"
+    },
+    {
+      "id": "official-004",
+      "title": "Hayley Atwell returns as Peggy Carter",
+      "date": "2026-07-25",
+      "details": "Disney confirmed Atwell's return at the 2026 San Diego Comic-Con presentation.",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+    },
+    {
+      "id": "official-005",
+      "title": "Official premise: heroes from three distinct universes collide",
+      "date": "2026-12-04",
+      "details": "Disney's official film page describes heroes from three distinct universes on a collision course against an existential threat.",
+      "source": "https://movies.disney.com/avengers-doomsday"
+    },
+    {
+      "id": "official-006",
+      "title": "US theatrical release date listed as December 18, 2026",
+      "date": "2026-12-04",
+      "details": "Disney's US film page lists December 18, 2026; international release dates differ by territory.",
+      "source": "https://movies.disney.com/avengers-doomsday"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-001",
+      "publisher": "Disney Movies",
+      "title": "Avengers: Doomsday official film page",
+      "url": "https://movies.disney.com/avengers-doomsday",
+      "sourceType": "official",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-002",
+      "publisher": "The Walt Disney Company",
+      "title": "Marvel Studios Announces Robert Downey Jr. and the Russo Brothers to Return",
+      "url": "https://thewaltdisneycompany.com/news/marvel-studios-announces-robert-downey-jr-and-the-russo-brothers-to-return-for-avengers-doomsday/",
+      "sourceType": "official",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-003",
+      "publisher": "The Walt Disney Company",
+      "title": "Marvel Studios Announces Avengers: Doomsday Cast",
+      "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/",
+      "sourceType": "official",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-004",
+      "publisher": "The Walt Disney Company",
+      "title": "Marvel Studios at San Diego Comic-Con 2026",
+      "url": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+      "sourceType": "official",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-005",
+      "publisher": "TheWrap",
+      "title": "Reed Richards Confronts Doctor Doom in Hall H Sneak Peek",
+      "url": "https://www.thewrap.com/industry-news/business/avengers-doomsday-reed-richards-confronts-doctor-doom-in-hall-h-sneak-peek/",
+      "sourceType": "original-report",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-006",
+      "publisher": "The Playlist",
+      "title": "Elizabeth Olsen Says She's Not In Avengers: Doomsday",
+      "url": "https://theplaylist.net/elizabeth-olsen-says-shes-not-in-avengers-doomsday-doesnt-know-when-wanda-returns-talks-projects-by-todd-solondz-more-20251112/",
+      "sourceType": "interview",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-007",
+      "publisher": "Variety",
+      "title": "Avengers: Doomsday Shot Without a Finished Script",
+      "url": "https://au.variety.com/2026/film/news/avengers-doomsday-shot-without-finished-script-russo-bros-defend-39936/",
+      "sourceType": "interview-report",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-008",
+      "publisher": "TheWrap",
+      "title": "Russo Brothers on Shooting Doomsday With an Unfinished Script",
+      "url": "https://www.thewrap.com/creative-content/movies/russo-brothers-defend-avengers-doomsday-unfinished-script/",
+      "sourceType": "interview-report",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-009",
+      "publisher": "ABC News",
+      "title": "What We Know From the New Avengers: Doomsday Trailer",
+      "url": "https://abcnews.com/amp/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
+      "sourceType": "trailer-report",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-010",
+      "publisher": "The National",
+      "title": "Eight Key Takeaways From Avengers: Doomsday Trailers",
+      "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/11/24/avengers-doomsday-trailer-takeaways-avengers-x-men-fantastic-four/",
+      "sourceType": "trailer-analysis",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-011",
+      "publisher": "Radio Times",
+      "title": "Avengers: Doomsday Final Trailer Shows Steve Rogers",
+      "url": "https://www.radiotimes.com/movies/scifi/avengers-doomsday-final-trailer-steve-rogers-newsupdate",
+      "sourceType": "trailer-analysis",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-012",
+      "publisher": "9to5Marvel",
+      "title": "Full Avengers Doomsday Story Just Leaked?",
+      "url": "https://www.9to5marvel.com/full-avengers-doomsday-story-just-leaked-plot-breakdown-analysis/",
+      "sourceType": "secondary-leak-coverage",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-013",
+      "publisher": "9to5Marvel",
+      "title": "Avengers: Doomsday Test Screening Reactions, Fact-Checked",
+      "url": "https://www.9to5marvel.com/avengers-doomsday-test-screening-reactions/",
+      "sourceType": "fact-check-and-rumour-tracking",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-014",
+      "publisher": "9to5Marvel",
+      "title": "Avengers Doomsday Reshoots Still Going",
+      "url": "https://www.9to5marvel.com/avengers-doomsday-reshoots-still-going-secret-wars-starts/",
+      "sourceType": "insider-report-relay",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-015",
+      "publisher": "ComicBook.com",
+      "title": "Avengers: Doomsday's Final Runtime Confirmed",
+      "url": "https://comicbook.com/movies/news/avengers-doomsdays-final-runtime-confirmed-and-its-not-as-long-as-we-expected/",
+      "sourceType": "ratings-board-report",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-016",
+      "publisher": "The Direct",
+      "title": "Russo Brothers Statement on Doctor Doom",
+      "url": "https://thedirect.com/article/russo-brothers-doctor-doom-avengers-doomsday-statement",
+      "sourceType": "interview-and-comics-context",
+      "accessedDate": "2026-12-04"
+    },
+    {
+      "id": "source-017",
+      "publisher": "Disney+",
+      "title": "Avengers: Doomsday Cast & Characters",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "sourceType": "official",
+      "accessedDate": "2026-12-04"
+    }
+  ]
+}
