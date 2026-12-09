@@ -1,0 +1,7 @@
+node_modules/
+dist/
+scripts/shot-*.png
+*.log
+.DS_Store
+.bob/
+node_modules
